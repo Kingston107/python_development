@@ -14,3 +14,6 @@ string1=[1,2,3,4,5]
 print(type(string1))    
 string2=["hello world","hi"]
 print(type(string2))
+input1=input("enter a string: ")
+print(input1)
+print(len(input1))
